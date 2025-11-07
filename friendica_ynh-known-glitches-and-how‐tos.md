@@ -3,7 +3,7 @@
 ### migrate existing media cache storage from Database to Filesystem:
 >_you must be running Friendica 2024.12-1~ynh4 or newer to use these instructions_
 
-* Navigate to `https://YOUR.DOMAIN.TLD/admin/storage`
+* Navigate to the admin panel of your Friendica instance's domain: e.g.,  `https://DOMAIN.TLD/admin/storage`
 * Click on `Filesystem`
 * In `Storage base path` field, enter full location of path to storage folder: `/home/yunohost.app/friendica/storage`
 * Click `Save & Use storage backend`
