@@ -12,6 +12,6 @@
 * Click `Save & Use storage backend`
 * Connect to your ynh server over ssh
 * Run command to open shell as `friendica` user:
-** `sudo yunohost app shell friendica`
+> `sudo yunohost app shell friendica`
 * Run command to migrate items stored in database to filesystem:
 > `bin/console storage move`
