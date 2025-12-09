@@ -1,6 +1,6 @@
 ## How-To...
 
-### migrate existing media cache storage from Database to Filesystem:
+### ▶ migrate existing media cache storage from Database to Filesystem:
 >_you must be running Friendica 2024.12-1~ynh4 or newer to use these instructions_
 
 
